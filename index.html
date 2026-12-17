@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alifatik Hidrokarbon Karşılaştırma Aracı</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom smooth transition for accordion */
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+            opacity: 0;
+        }
+        .accordion-content.active {
+            max-height: 500px;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen py-8 px-4 sm:px-6 lg:px-8">
+
+    <div class="max-w-5xl mx-auto space-y-10">
+        
+        <!-- Header -->
+        <header class="text-center space-y-2">
+            <span class="inline-block bg-indigo-100 text-indigo-700 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider">Kimya Eğitim Materyali</span>
+            <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">Alifatik Hidrokarbonlar Karşılaştırma Modülü</h1>
+            <p class="text-slate-600 max-w-2xl mx-auto text-sm sm:text-base">
+                Verilen bileşik gruplarının ortak ve farklı özelliklerini incelemek için ilgili tablonun altındaki butonlara tıklayınız.
+            </p>
+        </header>
+
+        <!-- BİRİNCİ BÖLÜM: a, b, c Bileşikleri -->
+        <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+            <!-- Table Container for Structures -->
+            <div class="grid grid-cols-1 md:grid-cols-3 bg-slate-800 text-white divide-y md:divide-y-0 md:divide-x divide-slate-700">
+                
+                <!-- a Bileşiği -->
+                <div class="p-6 flex flex-col items-center justify-center text-center relative group">
+                    <span class="absolute top-3 left-3 bg-amber-500 text-slate-900 font-bold text-xs w-7 h-7 rounded-full flex items-center justify-center shadow">a</span>
+                    <div class="bg-white p-3 rounded-xl shadow-inner w-full flex items-center justify-center my-3 min-h-[80px]">
+                        <span class="font-mono font-semibold text-purple-700 text-base sm:text-lg tracking-wide">
+                            CH<sub>3</sub>–CH(CH<sub>3</sub>)–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>3</sub>
+                        </span>
+                    </div>
+                    <span class="text-xs text-slate-300 font-medium">2-metilpentan</span>
+                </div>
+
+                <!-- b Bileşiği -->
+                <div class="p-6 flex flex-col items-center justify-center text-center relative group">
+                    <span class="absolute top-3 left-3 bg-amber-500 text-slate-900 font-bold text-xs w-7 h-7 rounded-full flex items-center justify-center shadow">b</span>
+                    <div class="bg-white p-3 rounded-xl shadow-inner w-full flex items-center justify-center my-3 min-h-[80px]">
+                        <span class="font-mono font-semibold text-purple-700 text-base sm:text-lg tracking-wide">
+                            CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>3</sub>
+                        </span>
+                    </div>
+                    <span class="text-xs text-slate-300 font-medium">Hegzan</span>
+                </div>
+
+                <!-- c Bileşiği -->
+                <div class="p-6 flex flex-col items-center justify-center text-center relative group">
+                    <span class="absolute top-3 left-3 bg-amber-500 text-slate-900 font-bold text-xs w-7 h-7 rounded-full flex items-center justify-center shadow">c</span>
+                    <div class="bg-white p-3 rounded-xl shadow-inner w-full flex items-center justify-center my-3 min-h-[80px]">
+                        <!-- Visual structural representation -->
+                        <div class="text-purple-700 font-mono text-sm sm:text-base font-semibold leading-tight text-center">
+                            CH<sub>3</sub><br>
+                            | <br>
+                            CH<sub>3</sub>–C–CH<sub>2</sub>–CH<sub>3</sub><br>
+                            | <br>
+                            CH<sub>3</sub>
+                        </div>
+                    </div>
+                    <span class="text-xs text-slate-300 font-medium">2,2-dimetilbütan</span>
+                </div>
+
+            </div>
+
+            <!-- Toggle Buttons Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2">
+                
+                <!-- Ortak Özellikler Buton & Bölüm -->
+                <div class="border-r border-b md:border-b-0 border-slate-200">
+                    <button onclick="toggleAccordion('sec1-ortak', this)" class="w-full bg-orange-600 hover:bg-orange-700 text-white font-bold py-4 px-6 flex items-center justify-between transition-colors cursor-pointer select-none">
+                        <span class="text-lg tracking-wide flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check"></i> Ortak Özellikler
+                        </span>
+                        <i class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    
+                    <div id="sec1-ortak" class="accordion-content bg-emerald-50">
+                        <ul class="p-6 space-y-3 text-slate-800">
+                            <li class="flex items-start gap-3">
+                                <span class="text-emerald-600 font-bold">•</span>
+                                <span class="font-medium">Kapalı formülleri</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-emerald-600 font-bold">•</span>
+                                <span class="font-medium">Yanma ürünleri</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-emerald-600 font-bold">•</span>
+                                <span class="font-medium">Apolar olma</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-emerald-600 font-bold">•</span>
+                                <span class="font-medium">C atomları hibritleşme türü sp<sup>3</sup>'tür.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Farklı Özellikler Buton & Bölüm -->
+                <div>
+                    <button onclick="toggleAccordion('sec1-farkli', this)" class="w-full bg-slate-700 hover:bg-slate-800 text-white font-bold py-4 px-6 flex items-center justify-between transition-colors cursor-pointer select-none">
+                        <span class="text-lg tracking-wide flex items-center gap-2">
+                            <i class="fa-solid fa-scale-balanced"></i> Farklı Özellikler
+                        </span>
+                        <i class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    
+                    <div id="sec1-farkli" class="accordion-content bg-emerald-50">
+                        <ul class="p-6 space-y-3 text-slate-800">
+                            <li class="flex items-start gap-3">
+                                <span class="text-emerald-600 font-bold">•</span>
+                                <span class="font-medium">Kaynama noktaları arasında <strong>b &gt; a &gt; c</strong> ilişkisi vardır.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-emerald-600 font-bold">•</span>
+                                <span class="font-medium">Buhar basınçları arasında <strong>c &gt; a &gt; b</strong> ilişkisi vardır.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-emerald-600 font-bold">•</span>
+                                <span class="font-medium">Benzer tepkimelere girme istekleri</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- İKİNCİ BÖLÜM: ç, d, e Bileşikleri -->
+        <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+            <!-- Table Container for Structures -->
+            <div class="grid grid-cols-1 md:grid-cols-3 bg-teal-900 text-white divide-y md:divide-y-0 md:divide-x divide-teal-800">
+                
+                <!-- ç Bileşiği -->
+                <div class="p-6 flex flex-col items-center justify-center text-center relative group">
+                    <span class="absolute top-3 left-3 bg-amber-500 text-slate-900 font-bold text-xs w-7 h-7 rounded-full flex items-center justify-center shadow">ç</span>
+                    <div class="bg-white p-3 rounded-xl shadow-inner w-full flex items-center justify-center my-3 min-h-[80px]">
+                        <div class="text-purple-700 font-mono text-sm sm:text-base font-semibold leading-tight text-center">
+                            CH<sub>3</sub>–CH–CH<sub>3</sub><br>
+                            | <br>
+                            CH<sub>3</sub>
+                        </div>
+                    </div>
+                    <span class="text-xs text-teal-200 font-medium">İzobütan (2-metilpropan)</span>
+                </div>
+
+                <!-- d Bileşiği -->
+                <div class="p-6 flex flex-col items-center justify-center text-center relative group">
+                    <span class="absolute top-3 left-3 bg-amber-500 text-slate-900 font-bold text-xs w-7 h-7 rounded-full flex items-center justify-center shadow">d</span>
+                    <div class="bg-white p-3 rounded-xl shadow-inner w-full flex items-center justify-center my-3 min-h-[80px]">
+                        <!-- Iskelet formülü / çizgi bağı gösterimi temsili -->
+                        <div class="text-purple-700 font-mono text-sm sm:text-base font-semibold text-center">
+                            CH<sub>3</sub>–CH<sub>2</sub>–CH(CH<sub>3</sub>)–CH<sub>3</sub>
+                        </div>
+                    </div>
+                    <span class="text-xs text-teal-200 font-medium">İzopentan (2-metilbütan)</span>
+                </div>
+
+                <!-- e Bileşiği -->
+                <div class="p-6 flex flex-col items-center justify-center text-center relative group">
+                    <span class="absolute top-3 left-3 bg-amber-500 text-slate-900 font-bold text-xs w-7 h-7 rounded-full flex items-center justify-center shadow">e</span>
+                    <div class="bg-white p-3 rounded-xl shadow-inner w-full flex items-center justify-center my-3 min-h-[80px]">
+                        <span class="font-mono font-semibold text-purple-700 text-base sm:text-lg tracking-wide">
+                            CH<sub>2</sub>=CH–CH<sub>2</sub>–CH<sub>3</sub>
+                        </span>
+                    </div>
+                    <span class="text-xs text-teal-200 font-medium">1-büten (Alken)</span>
+                </div>
+
+            </div>
+
+            <!-- Toggle Buttons Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2">
+                
+                <!-- Ortak Özellikler Buton & Bölüm -->
+                <div class="border-r border-b md:border-b-0 border-slate-200">
+                    <button onclick="toggleAccordion('sec2-ortak', this)" class="w-full bg-orange-600 hover:bg-orange-700 text-white font-bold py-4 px-6 flex items-center justify-between transition-colors cursor-pointer select-none">
+                        <span class="text-lg tracking-wide flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check"></i> Ortak Özellikler
+                        </span>
+                        <i class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    
+                    <div id="sec2-ortak" class="accordion-content bg-emerald-50">
+                        <ul class="p-6 space-y-3 text-slate-800">
+                            <li class="flex items-start gap-3">
+                                <span class="text-emerald-600 font-bold">•</span>
+                                <span class="font-medium">Yanma ürünleri</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-emerald-600 font-bold">•</span>
+                                <span class="font-medium">Apolar olma</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-emerald-600 font-bold">•</span>
+                                <span class="font-medium">Moleküllerin içerdiği toplam C sayısı</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Farklı Özellikler Buton & Bölüm -->
+                <div>
+                    <button onclick="toggleAccordion('sec2-farkli', this)" class="w-full bg-slate-700 hover:bg-slate-800 text-white font-bold py-4 px-6 flex items-center justify-between transition-colors cursor-pointer select-none">
+                        <span class="text-lg tracking-wide flex items-center gap-2">
+                            <i class="fa-solid fa-scale-balanced"></i> Farklı Özellikler
+                        </span>
+                        <i class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    
+                    <div id="sec2-farkli" class="accordion-content bg-emerald-50">
+                        <ul class="p-6 space-y-3 text-slate-800">
+                            <li class="flex items-start gap-3">
+                                <span class="text-emerald-600 font-bold">•</span>
+                                <span class="font-medium">Kaynama noktaları arasında <strong>d &gt; e &gt; ç</strong> ilişkisi vardır.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-emerald-600 font-bold">•</span>
+                                <span class="font-medium">Tepkimelere girme reaktivitesi en fazla olan <strong>e</strong>'dir.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-emerald-600 font-bold">•</span>
+                                <span class="font-medium">Yalnız <strong>e</strong> katılma tepkimesi verir.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-emerald-600 font-bold">•</span>
+                                <span class="font-medium">Yalnız <strong>e</strong> polimerleşme tepkimesi verir.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-emerald-600 font-bold">•</span>
+                                <span class="font-medium"><strong>ç</strong> ve <strong>d</strong>'de sadece sigma bağları bulunurken <strong>e</strong>'de pi ve sigma bağları bulunur.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer Note -->
+        <footer class="text-center text-xs text-slate-500 py-4">
+            Alifatik Hidrokarbonlar Karşılaştırma Modülü © 2026 | Etkileşimli Kimya Sunumu
+        </footer>
+
+    </div>
+
+    <!-- JavaScript for Toggle / Accordion functionality -->
+    <script>
+        function toggleAccordion(contentId, buttonElement) {
+            const content = document.getElementById(contentId);
+            const icon = buttonElement.querySelector('.fa-chevron-down');
+            
+            // Toggle active class on content
+            content.classList.toggle('active');
+            
+            // Rotate arrow icon
+            if (content.classList.contains('active')) {
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+    </script>
+</body>
+</html>
